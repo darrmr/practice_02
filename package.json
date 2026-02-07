@@ -1,0 +1,24 @@
+{
+  "name": "practice_02",
+  "version": "1.0.0",
+  "description": "Выполнение практических заданий 1-2",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "sass": "sass --watch scss:public/css --style compressed --quiet",
+    "dev-all": "npm run sass & npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "sass": "^1.97.3"
+  }
+}
